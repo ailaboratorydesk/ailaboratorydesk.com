@@ -1,0 +1,52 @@
+---
+/**
+ * Privacy policy: DRAFT placeholder (LAB-8 placement preview). Shows where the policy will live.
+ * Wording is pending Daniel's approval; keep sections factual and do not add legal claims.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+<BaseLayout
+  title={`Privacy Policy (draft) — ${SITE.name}`}
+  description="Draft placeholder for the AI LABORATORY™ privacy policy."
+  path="/privacy/"
+>
+  <main class="section" id="privacy">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Privacy</span></nav>
+      <div class="section-head">
+        <div class="section-eyebrow">Privacy</div>
+        <h1 class="section-title">Privacy Policy</h1>
+      </div>
+      <div class="draft-stamp" role="note">Draft — wording pending Daniel's approval</div>
+      <p class="draft-note">Placeholder layout: this shows where the AI LABORATORY™ privacy policy will live.</p>
+
+      <div class="pp-list">
+        <section class="pp-sec">
+          <h2>What the contact form collects</h2>
+          <p>The contact form asks for your name, your email address, and a message about what you want to build.</p>
+          <span class="pp-tbd">[Final wording pending]</span>
+        </section>
+        <section class="pp-sec">
+          <h2>Who processes it (Web3Forms)</h2>
+          <p>Form submissions are delivered by Web3Forms, a third-party form service, which forwards them by email.</p>
+          <span class="pp-tbd">[Final wording pending]</span>
+        </section>
+        <section class="pp-sec">
+          <h2>How long it's kept</h2>
+          <p>Retention period to be confirmed.</p>
+          <span class="pp-tbd">[Final wording pending]</span>
+        </section>
+        <section class="pp-sec">
+          <h2>Contact</h2>
+          <p>Questions about this policy can be sent through the <a href="/#contact">contact form</a>.</p>
+          <span class="pp-tbd">[Final wording pending]</span>
+        </section>
+      </div>
+
+      <div class="cs-page-actions">
+        <a class="btn btn-secondary" href="/"><span class="arr">←</span> Home</a>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

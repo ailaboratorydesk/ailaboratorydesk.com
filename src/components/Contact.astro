@@ -46,7 +46,14 @@ import { SITE } from '../data/site';
           <label for="project">What are you trying to build?</label>
           <textarea id="project" name="message" required></textarea>
         </div>
+        {/* LAB-8 placement preview: a spam check (CAPTCHA) will sit here. Placeholder only; no service or key is wired up. */}
+        <div class="captcha-slot" role="note" aria-label="Spam check placeholder">
+          <span class="captcha-tag">Placeholder</span>
+          <strong>Spam check (CAPTCHA) will appear here</strong>
+          <span>Preview only. No spam-check service is connected yet.</span>
+        </div>
         <button class="btn btn-primary" type="submit">Send Inquiry <span class="arr">→</span></button>
+        <p class="form-notice">By sending this form you agree to our <a href="/privacy/">Privacy Policy</a>.</p>
         <p id="inquiry-sent" class="form-sent" role="status" tabindex="-1">Thanks — your inquiry was sent.</p>
       </form>
     </div>
