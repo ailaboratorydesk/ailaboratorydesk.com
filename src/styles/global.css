@@ -247,6 +247,8 @@ a{color:var(--accent);text-decoration:none}
 .form .btn-primary{justify-content:center;margin-top:4px}
 .form-sent{display:none;margin:0;padding:12px 14px;border:1px solid var(--accent);border-radius:8px;color:#cdd9e0;font-size:15px;line-height:1.5}
 .form-sent:target{display:block}
+.form .h-captcha{min-height:78px;margin-top:2px}
+.form-error{margin:-4px 0 0;font-size:14px;line-height:1.5;color:var(--note)}
 .form-sent:focus{outline:none}
 
 /* ===== FOOTER ===== */

@@ -28,7 +28,7 @@ import { SITE } from '../data/site';
         </div>
       </div>
 
-      <form class="form" action={SITE.contactFormAction} method="POST">
+      <form class="form" id="contact-form" action={SITE.contactFormAction} method="POST">
         <input type="hidden" name="access_key" value={SITE.contactFormKey}>
         <input type="hidden" name="subject" value={SITE.contactFormSubject}>
         <input type="hidden" name="from_name" value={SITE.contactFormFromName}>
@@ -46,9 +46,30 @@ import { SITE } from '../data/site';
           <label for="project">What are you trying to build?</label>
           <textarea id="project" name="message" required></textarea>
         </div>
+        {/* Spam check: Web3Forms' free hCaptcha integration (no key needed; the client script supplies Web3Forms' public sitekey). */}
+        <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+        <p id="captcha-error" class="form-error" role="alert" hidden>Please complete the spam check before sending.</p>
         <button class="btn btn-primary" type="submit">Send Inquiry <span class="arr">→</span></button>
         <p id="inquiry-sent" class="form-sent" role="status" tabindex="-1">Thanks — your inquiry was sent.</p>
       </form>
     </div>
   </div>
 </section>
+
+<script is:inline src="https://web3forms.com/client/script.js" async defer></script>
+<script is:inline>
+(function () {
+  var form = document.getElementById('contact-form');
+  if (!form) return;
+  var err = document.getElementById('captcha-error');
+  form.addEventListener('submit', function (e) {
+    var field = form.querySelector('[name="h-captcha-response"]');
+    if (!field || !field.value) {
+      e.preventDefault();
+      if (err) { err.hidden = false; }
+      return;
+    }
+    if (err) { err.hidden = true; }
+  });
+})();
+</script>
